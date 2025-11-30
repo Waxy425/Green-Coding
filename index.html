@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palazzo Reale Hotel - Milano Centro Storico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">PALAZZO REALE</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#storia">Storia</a></li>
+            <li><a href="#camere">Camere</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>PALAZZO REALE</h1>
+            <p>Nel cuore di Milano dal 1887</p>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <section id="storia" class="section storia">
+        <h2 class="section-title">La Nostra Storia</h2>
+        <p class="section-subtitle">Un patrimonio di eleganza e tradizione</p>
+        <div class="storia-content">
+            <div class="storia-text">
+                <p>Dal 1887, il Palazzo Reale Hotel rappresenta l'essenza dell'ospitalità milanese. Situato nel cuore pulsante del centro storico di Milano, a pochi passi dal Duomo e dalla Galleria Vittorio Emanuele II, il nostro hotel occupa un edificio storico che ha visto passare generazioni di viaggiatori illustri.</p>
+                <br>
+                <p>Le nostre mura raccontano storie di arte, cultura e raffinatezza. Ogni dettaglio del palazzo è stato restaurato con cura per preservare l'architettura originale ottocentesca, fondendo eleganza classica e comfort contemporaneo. Gli affreschi delle sale comuni, i soffitti decorati e i pavimenti in marmo originale testimoniano un'epoca di splendore che continuiamo a celebrare ogni giorno.</p>
+                <br>
+                <p>Scegliere il Palazzo Reale significa immergersi nell'autenticità di Milano, vivendo un'esperienza unica dove storia e modernità si incontrano in perfetta armonia.</p>
+            </div>
+            <div class="storia-image"></div>
+        </div>
+    </section>
+
+    <section id="camere" class="section">
+        <h2 class="section-title">Le Nostre Camere</h2>
+        <p class="section-subtitle">Eleganza e comfort per ogni esigenza</p>
+        <div class="camere-grid">
+            <div class="camera-card">
+                <div class="camera-image" data-icon="🛏️"></div>
+                <div class="camera-info">
+                    <h3>Camera Classic</h3>
+                    <p>Eleganza senza tempo in 28 mq di raffinato comfort. Arredi d'epoca restaurati e vista sulla città storica.</p>
+                    <div class="camera-features">
+                        <span class="feature">Wi-Fi</span>
+                        <span class="feature">Minibar</span>
+                        <span class="feature">TV LED</span>
+                        <span class="feature">Bagno marmo</span>
+                    </div>
+                    <div class="price">€180/notte</div>
+                    <a href="#" class="cta-button">Prenota Ora</a>
+                </div>
+            </div>
+
+            <div class="camera-card">
+                <div class="camera-image" data-icon="👑"></div>
+                <div class="camera-info">
+                    <h3>Suite Deluxe</h3>
+                    <p>45 mq di puro lusso con salotto separato. Affreschi originali e vista panoramica sul Duomo di Milano.</p>
+                    <div class="camera-features">
+                        <span class="feature">Wi-Fi</span>
+                        <span class="feature">Minibar</span>
+                        <span class="feature">TV LED</span>
+                        <span class="feature">Vasca idromassaggio</span>
+                    </div>
+                    <div class="price">€320/notte</div>
+                    <a href="#" class="cta-button">Prenota Ora</a>
+                </div>
+            </div>
+
+            <div class="camera-card">
+                <div class="camera-image" data-icon="✨"></div>
+                <div class="camera-info">
+                    <h3>Suite Reale</h3>
+                    <p>L'eccellenza assoluta in 70 mq. Camera matrimoniale, salotto, studio e terrazza privata con vista mozzafiato.</p>
+                    <div class="camera-features">
+                        <span class="feature">Wi-Fi</span>
+                        <span class="feature">Minibar premium</span>
+                        <span class="feature">Home cinema</span>
+                        <span class="feature">Maggiordomo</span>
+                    </div>
+                    <div class="price">€550/notte</div>
+                    <a href="#" class="cta-button">Prenota Ora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contatti">
+        <h3>Palazzo Reale Hotel ★★★★</h3>
+        <p>Via del Centro, 15 - 20121 Milano MI</p>
+        <p>Tel: +39 02 1234 5678 | Email: info@palazzorealehotel.it</p>
+        <p style="margin-top: 30px; opacity: 0.7;">© 2024 Palazzo Reale Hotel. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Parallax effect
+        window.addEventListener('scroll', () => {
+            const hero = document.querySelector('.hero');
+            const scrolled = window.pageYOffset;
+            hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+        });
+    </script>
+</body>
+</html>
