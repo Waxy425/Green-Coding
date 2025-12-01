@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camera Classic - Palazzo Reale Hotel</title>
+    <link rel="stylesheet" href="classic.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">PALAZZO REALE</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#dettagli">Dettagli</a></li>
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#prenota">Prenota</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>CAMERA CLASSIC</h1>
+            <p>Eleganza senza tempo nel cuore di Milano</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="intro-section">
+            <h2>Un Rifugio di Raffinatezza</h2>
+            <p>La Camera Classic del Palazzo Reale rappresenta l'equilibrio perfetto tra tradizione e comfort moderno. Ogni dettaglio è stato curato per offrire un'esperienza autentica nel cuore storico di Milano, a pochi passi dal Duomo.</p>
+        </section>
+
+        <div class="content-grid" id="dettagli">
+            <div class="gallery">
+                <div class="gallery-item">🛏️</div>
+                <div class="gallery-item">🪟</div>
+                <div class="gallery-item">🛁</div>
+            </div>
+
+            <div class="details">
+                <h3>Caratteristiche</h3>
+                <ul class="details-list">
+                    <li>28 mq di spazio elegante</li>
+                    <li>Arredi d'epoca restaurati</li>
+                    <li>Vista sulla città storica</li>
+                    <li>Letto matrimoniale king size</li>
+                    <li>Bagno privato in marmo bianco</li>
+                    <li>Soffitti alti con decorazioni originali</li>
+                    <li>Pavimenti in parquet d'epoca</li>
+                    <li>Scrivania in legno massello</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="features-section" id="servizi">
+            <h2 style="text-align: center; color: #8b6914; font-size: 36px; font-weight: 300;">Comfort Moderni</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">📶</div>
+                    <h4>Wi-Fi Gratuito</h4>
+                    <p>Connessione ultra-veloce in fibra ottica in tutta la camera</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🍷</div>
+                    <h4>Minibar</h4>
+                    <p>Selezione di bevande premium e snack gourmet</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📺</div>
+                    <h4>TV LED 49"</h4>
+                    <p>Smart TV con canali satellitari internazionali</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛁</div>
+                    <h4>Bagno in Marmo</h4>
+                    <p>Doccia walk-in, prodotti cortesia di lusso</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">❄️</div>
+                    <h4>Climatizzazione</h4>
+                    <p>Sistema di controllo temperatura indipendente</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">☕</div>
+                    <h4>Set Cortesia</h4>
+                    <p>Macchina caffè espresso e selezione tè pregiati</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-section" id="prenota">
+            <h3>Tariffe Camera Classic</h3>
+            <div class="price">€180</div>
+            <p class="price-note">per notte - Colazione inclusa</p>
+            <a href="index.html" class="cta-button">Prenota Ora</a>
+        </section>
+    </div>
+
+    <footer>
+        <h3>PALAZZO REALE HOTEL ★★★★</h3>
+        <p>Via del Centro, 15 - 20121 Milano MI</p>
+        <p>Tel: +39 02 1234 5678 | Email: info@palazzorealehotel.it</p>
+        <p style="margin-top: 30px; opacity: 0.7;">© 2024 Palazzo Reale Hotel. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Fade in on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-item, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

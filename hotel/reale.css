@@ -1,0 +1,408 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            color: #2c2c2c;
+            line-height: 1.6;
+            background: #fafafa;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: #8b7355;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2c2c2c;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #8b7355;
+        }
+
+        .hero-suite {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%238b7355" width="1200" height="800"/><text x="600" y="400" font-size="200" text-anchor="middle" fill="white" opacity="0.3">✨</text></svg>');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 70px;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin-bottom: 15px;
+            letter-spacing: 5px;
+            font-weight: 300;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            letter-spacing: 2px;
+            opacity: 0.95;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 30px;
+        }
+
+        .suite-intro {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .suite-intro h2 {
+            font-size: 42px;
+            color: #8b7355;
+            margin-bottom: 20px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .suite-intro p {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .suite-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 80px;
+            align-items: center;
+        }
+
+        .suite-image-main {
+            width: 100%;
+            height: 450px;
+            background: linear-gradient(135deg, #d4af37 0%, #8b7355 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 120px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+
+        .suite-info {
+            padding: 20px;
+        }
+
+        .suite-info h3 {
+            font-size: 32px;
+            color: #8b7355;
+            margin-bottom: 25px;
+            font-weight: 400;
+        }
+
+        .suite-info p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .suite-specs {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            margin-bottom: 60px;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .spec-item {
+            text-align: center;
+            padding: 25px;
+            border: 2px solid #f0f0f0;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .spec-item:hover {
+            border-color: #8b7355;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(139, 115, 85, 0.1);
+        }
+
+        .spec-icon {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .spec-item h4 {
+            font-size: 18px;
+            color: #8b7355;
+            margin-bottom: 10px;
+        }
+
+        .spec-item p {
+            font-size: 14px;
+            color: #777;
+        }
+
+        .amenities {
+            background: #f8f6f3;
+            padding: 60px 0;
+        }
+
+        .amenities h3 {
+            text-align: center;
+            font-size: 36px;
+            color: #8b7355;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        .amenity-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+
+        .amenity-card h4 {
+            color: #8b7355;
+            font-size: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .amenity-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .amenity-card li {
+            padding: 8px 0;
+            color: #666;
+            font-size: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .amenity-card li:last-child {
+            border-bottom: none;
+        }
+
+        .amenity-card li:before {
+            content: "✓ ";
+            color: #8b7355;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .gallery {
+            padding: 80px 0;
+        }
+
+        .gallery h3 {
+            text-align: center;
+            font-size: 36px;
+            color: #8b7355;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            transition: transform 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item:nth-child(1) { background: linear-gradient(135deg, #c9a961 0%, #8b7355 100%); }
+        .gallery-item:nth-child(2) { background: linear-gradient(135deg, #d4af37 0%, #9d8562 100%); }
+        .gallery-item:nth-child(3) { background: linear-gradient(135deg, #b89968 0%, #8b7355 100%); }
+        .gallery-item:nth-child(4) { background: linear-gradient(135deg, #8b7355 0%, #6b5745 100%); }
+        .gallery-item:nth-child(5) { background: linear-gradient(135deg, #d4af37 0%, #8b7355 100%); }
+        .gallery-item:nth-child(6) { background: linear-gradient(135deg, #c9a961 0%, #7d6854 100%); }
+
+        .booking-section {
+            background: #8b7355;
+            color: white;
+            padding: 80px 30px;
+            text-align: center;
+        }
+
+        .booking-content h3 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .price-display {
+            font-size: 56px;
+            margin: 30px 0;
+            font-weight: bold;
+        }
+
+        .price-display span {
+            font-size: 28px;
+            opacity: 0.9;
+        }
+
+        .booking-info {
+            font-size: 16px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 18px 45px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #8b7355;
+            font-weight: bold;
+        }
+
+        .btn-primary:hover {
+            background: #f0f0f0;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #8b7355;
+        }
+
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 40px 30px;
+        }
+
+        footer h4 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+
+        footer p {
+            font-size: 14px;
+            opacity: 0.8;
+            margin: 8px 0;
+        }
+
+        @media (max-width: 768px) {
+            .suite-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-content h1 {
+                font-size: 40px;
+            }
+
+            nav {
+                padding: 15px 20px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
